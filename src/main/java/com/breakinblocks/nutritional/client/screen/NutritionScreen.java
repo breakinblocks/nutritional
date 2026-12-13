@@ -74,7 +74,7 @@ public final class NutritionScreen extends Screen {
             mc.getConnection().send(new ServerboundContainerClosePacket(player.containerMenu.containerId));
             player.containerMenu = player.inventoryMenu;
         }
-        mc.setScreen(new NutritionScreen(parent));
+        mc.gui.setScreen(new NutritionScreen(parent));
     }
 
     private static int panelHeight() {
@@ -108,7 +108,7 @@ public final class NutritionScreen extends Screen {
                 .build());
 
         hudMove = addRenderableWidget(Button.builder(Component.translatable("screen.nutritional.hud.move"),
-                        b -> Minecraft.getInstance().setScreen(new HudPlacementScreen(this)))
+                        b -> Minecraft.getInstance().gui.setScreen(new HudPlacementScreen(this)))
                 .pos(left + PADDING + buttonWidth + BUTTON_GAP, buttonY)
                 .size(buttonWidth, BUTTON_HEIGHT)
                 .build());
@@ -217,7 +217,7 @@ public final class NutritionScreen extends Screen {
 
     @Override
     public void onClose() {
-        Minecraft.getInstance().setScreen(parent);
+        Minecraft.getInstance().gui.setScreen(parent);
     }
 
     @Override

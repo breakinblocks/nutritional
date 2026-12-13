@@ -68,8 +68,8 @@ public final class TierHudOverlay {
         trackTierChange();
 
         boolean placing = HudPlacement.isActive();
-        if (!placing && (!NutritionalConfig.CLIENT.hudEnabled.get() || mc.options.hideGui)) return;
-        if (!placing && mc.screen != null && !(mc.screen instanceof ChatScreen)) return;
+        if (!placing && (!NutritionalConfig.CLIENT.hudEnabled.get() || mc.gui.hud.isHidden())) return;
+        if (!placing && mc.gui.screen() != null && !(mc.gui.screen() instanceof ChatScreen)) return;
 
         Optional<Content> active = activeContent(mc);
         if (active.isEmpty() && !placing) return;

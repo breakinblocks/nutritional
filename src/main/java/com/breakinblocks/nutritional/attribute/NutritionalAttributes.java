@@ -3,7 +3,7 @@ package com.breakinblocks.nutritional.attribute;
 import com.breakinblocks.nutritional.Nutritional;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.ai.attributes.Attribute;
 import net.minecraft.world.entity.ai.attributes.RangedAttribute;
 import net.neoforged.bus.api.IEventBus;
@@ -37,8 +37,8 @@ public final class NutritionalAttributes {
 
     @SubscribeEvent
     public static void onAttachAttributes(EntityAttributeModificationEvent event) {
-        event.add(EntityType.PLAYER, attr(NUTRIENT_ABSORPTION));
-        event.add(EntityType.PLAYER, attr(NUTRIENT_DECAY_RATE));
+        event.add(EntityTypes.PLAYER, attr(NUTRIENT_ABSORPTION));
+        event.add(EntityTypes.PLAYER, attr(NUTRIENT_DECAY_RATE));
     }
 
     private static Holder<Attribute> attr(DeferredHolder<Attribute, Attribute> holder) {

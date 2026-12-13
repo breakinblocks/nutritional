@@ -1,5 +1,6 @@
 package com.breakinblocks.nutritional.config;
 
+import com.breakinblocks.nutritional.Nutritional;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.config.ModConfig;
 import net.neoforged.neoforge.common.ModConfigSpec;
@@ -26,7 +27,7 @@ public final class NutritionalConfig {
     private NutritionalConfig() {}
 
     public static void register(ModContainer container) {
-        container.registerConfig(ModConfig.Type.SERVER, SERVER_SPEC);
+        container.registerConfig(ModConfig.Type.SYNCED, SERVER_SPEC, Nutritional.MOD_ID + "-server.toml");
         container.registerConfig(ModConfig.Type.CLIENT, CLIENT_SPEC);
     }
 

@@ -27,6 +27,6 @@ side = "BOTH"
 [[dependencies.${mod_id}]]
 modId = "jei"
 type = "optional"
-versionRange = "[29,)"
+versionRange = "[31,)"
 ordering = "AFTER"
 side = "CLIENT"

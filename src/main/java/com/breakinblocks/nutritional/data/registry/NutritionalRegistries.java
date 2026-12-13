@@ -10,7 +10,7 @@ import com.breakinblocks.nutritional.data.codec.SustainedRewardDefinition;
 import net.minecraft.core.Registry;
 import net.minecraft.resources.ResourceKey;
 import net.neoforged.bus.api.IEventBus;
-import net.neoforged.neoforge.registries.DataPackRegistryEvent;
+import net.neoforged.neoforge.registries.NewDatapackRegistryEvent;
 
 public final class NutritionalRegistries {
 
@@ -38,12 +38,12 @@ public final class NutritionalRegistries {
         modBus.addListener(NutritionalRegistries::onNewRegistry);
     }
 
-    private static void onNewRegistry(DataPackRegistryEvent.NewRegistry event) {
-        event.dataPackRegistry(NUTRIENT, NutrientDefinition.CODEC, NutrientDefinition.CODEC);
-        event.dataPackRegistry(EFFECT, NutritionEffectDef.CODEC, NutritionEffectDef.CODEC);
-        event.dataPackRegistry(FOOD_HINT, FoodHintDef.CODEC, FoodHintDef.CODEC);
-        event.dataPackRegistry(DIET_TIER, DietTierDefinition.CODEC, DietTierDefinition.CODEC);
-        event.dataPackRegistry(SUSTAINED_REWARD, SustainedRewardDefinition.CODEC, SustainedRewardDefinition.CODEC);
-        event.dataPackRegistry(DIMENSION_MODIFIER, DimensionModifier.CODEC, DimensionModifier.CODEC);
+    private static void onNewRegistry(NewDatapackRegistryEvent event) {
+        event.worldRegistry(NUTRIENT, NutrientDefinition.CODEC, NutrientDefinition.CODEC);
+        event.worldRegistry(EFFECT, NutritionEffectDef.CODEC, NutritionEffectDef.CODEC);
+        event.worldRegistry(FOOD_HINT, FoodHintDef.CODEC, FoodHintDef.CODEC);
+        event.worldRegistry(DIET_TIER, DietTierDefinition.CODEC, DietTierDefinition.CODEC);
+        event.worldRegistry(SUSTAINED_REWARD, SustainedRewardDefinition.CODEC, SustainedRewardDefinition.CODEC);
+        event.worldRegistry(DIMENSION_MODIFIER, DimensionModifier.CODEC, DimensionModifier.CODEC);
     }
 }

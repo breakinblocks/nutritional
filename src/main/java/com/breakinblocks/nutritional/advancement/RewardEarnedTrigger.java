@@ -2,18 +2,19 @@ package com.breakinblocks.nutritional.advancement;
 
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
-import net.minecraft.advancements.Criterion;
-import net.minecraft.advancements.criterion.ContextAwarePredicate;
-import net.minecraft.advancements.criterion.SimpleCriterionTrigger;
+import net.minecraft.advancements.triggers.Criterion;
+import net.minecraft.advancements.triggers.SimpleCriterionTrigger;
+import net.minecraft.core.Holder;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 
 import java.util.Optional;
 
 public final class RewardEarnedTrigger extends SimpleCriterionTrigger<RewardEarnedTrigger.Instance> {
 
     public static final Codec<Instance> CODEC = RecordCodecBuilder.create(b -> b.group(
-            ContextAwarePredicate.CODEC.optionalFieldOf("player").forGetter(Instance::player),
+            LootItemCondition.CODEC.optionalFieldOf("player").forGetter(Instance::player),
             Identifier.CODEC.optionalFieldOf("reward").forGetter(Instance::reward)
     ).apply(b, Instance::new));
 
@@ -34,7 +35,7 @@ public final class RewardEarnedTrigger extends SimpleCriterionTrigger<RewardEarn
         return NutritionalCriteria.REWARD_EARNED.get().createCriterion(new Instance(Optional.empty(), Optional.of(rewardId)));
     }
 
-    public record Instance(Optional<ContextAwarePredicate> player,
+    public record Instance(Optional<Holder<LootItemCondition>> player,
                            Optional<Identifier> reward) implements SimpleCriterionTrigger.SimpleInstance {
 
         public boolean matches(Identifier rewardId) {

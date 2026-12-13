@@ -19,7 +19,7 @@ public final class NutritionalKeybinds {
 
     public static final KeyMapping OPEN_NUTRITION = new KeyMapping(
             "key.nutritional.open_nutrition",
-            InputConstants.Type.KEYSYM,
+            InputConstants.Type.KEYBOARD,
             InputConstants.KEY_N,
             CATEGORY
     );
@@ -43,10 +43,10 @@ public final class NutritionalKeybinds {
         @SubscribeEvent
         public static void onClientTick(ClientTickEvent.Post event) {
             Minecraft mc = Minecraft.getInstance();
-            if (mc.player == null || mc.screen != null) return;
+            if (mc.player == null || mc.gui.screen() != null) return;
             while (OPEN_NUTRITION.consumeClick()) {
                 if (NutritionalConfig.CLIENT.guiEnabled.get()) {
-                    mc.setScreen(new NutritionScreen(null));
+                    mc.gui.setScreen(new NutritionScreen(null));
                 }
             }
         }

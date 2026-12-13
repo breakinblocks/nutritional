@@ -32,7 +32,7 @@ public final class InventoryButton extends ImageButton {
     }
 
     private static int buttonX(InventoryScreen screen) {
-        return screen.getGuiLeft() + NutritionalConfig.CLIENT.guiButtonX.get();
+        return screen.getLeftPos() + NutritionalConfig.CLIENT.guiButtonX.get();
     }
 
     @Override

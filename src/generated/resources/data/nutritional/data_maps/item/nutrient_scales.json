@@ -2838,6 +2838,253 @@
         "nutritional:grain": 1.0
       }
     },
+    "brewinandchewin:apple_jelly": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:fruit": 1.0
+      }
+    },
+    "brewinandchewin:cheesy_pasta": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:dairy": 0.25,
+        "nutritional:grain": 0.1944,
+        "nutritional:protein": 0.3056,
+        "nutritional:vegetable": 0.25
+      }
+    },
+    "brewinandchewin:cocoa_fudge": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:dairy": 0.3333,
+        "nutritional:fruit": 0.6667
+      }
+    },
+    "brewinandchewin:creamy_onion_soup": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:dairy": 0.25,
+        "nutritional:grain": 0.25,
+        "nutritional:vegetable": 0.5
+      }
+    },
+    "brewinandchewin:fiery_fondue": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:dairy": 0.3333,
+        "nutritional:grain": 0.1667,
+        "nutritional:protein": 0.1667,
+        "nutritional:vegetable": 0.3333
+      }
+    },
+    "brewinandchewin:flaxen_cheese_wedge": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:dairy": 1.0
+      }
+    },
+    "brewinandchewin:glittering_grenadine": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:fruit": 1.0
+      }
+    },
+    "brewinandchewin:glow_berry_marmalade": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:fruit": 1.0
+      }
+    },
+    "brewinandchewin:ham_and_cheese_sandwich": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:dairy": 0.25,
+        "nutritional:grain": 0.5,
+        "nutritional:protein": 0.25
+      }
+    },
+    "brewinandchewin:horror_lasagna": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:dairy": 0.4,
+        "nutritional:grain": 0.1556,
+        "nutritional:protein": 0.0444,
+        "nutritional:vegetable": 0.4
+      }
+    },
+    "brewinandchewin:jerky": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:protein": 1.0
+      }
+    },
+    "brewinandchewin:kimchi": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:vegetable": 1.0
+      }
+    },
+    "brewinandchewin:kippers": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:protein": 0.6667,
+        "nutritional:vegetable": 0.3333
+      }
+    },
+    "brewinandchewin:pickled_pickles": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:fruit": 0.5,
+        "nutritional:vegetable": 0.5
+      }
+    },
+    "brewinandchewin:pizza_slice": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:dairy": 0.1429,
+        "nutritional:grain": 0.4286,
+        "nutritional:protein": 0.1429,
+        "nutritional:vegetable": 0.2857
+      }
+    },
+    "brewinandchewin:quiche_slice": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:dairy": 0.3437,
+        "nutritional:grain": 0.1008,
+        "nutritional:protein": 0.4444,
+        "nutritional:vegetable": 0.1111
+      }
+    },
+    "brewinandchewin:scarlet_cheese_wedge": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:dairy": 1.0
+      }
+    },
+    "brewinandchewin:scarlet_pierogi": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:dairy": 0.25,
+        "nutritional:grain": 0.2056,
+        "nutritional:protein": 0.0444,
+        "nutritional:vegetable": 0.5
+      }
+    },
+    "brewinandchewin:sweet_berry_jam": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:fruit": 1.0
+      }
+    },
+    "brewinandchewin:vegetable_omelet": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "brewinandchewin"
+        }
+      ],
+      "scales": {
+        "nutritional:dairy": 0.2,
+        "nutritional:protein": 0.4,
+        "nutritional:vegetable": 0.4
+      }
+    },
     "casualnessdelight:beef_bobo_chicken": {
       "neoforge:conditions": [
         {
@@ -21291,6 +21538,378 @@
         "nutritional:vegetable": 0.3333
       }
     },
+    "delightfulcreators:incomplete_apple_pie": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:fruit": 0.5,
+        "nutritional:grain": 0.5
+      }
+    },
+    "delightfulcreators:incomplete_bacon_and_eggs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:protein": 1.0
+      }
+    },
+    "delightfulcreators:incomplete_bacon_sandwich": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:grain": 0.3173,
+        "nutritional:protein": 0.3889,
+        "nutritional:vegetable": 0.2938
+      }
+    },
+    "delightfulcreators:incomplete_chicken_sandwich": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:grain": 0.3119,
+        "nutritional:protein": 0.3723,
+        "nutritional:vegetable": 0.3158
+      }
+    },
+    "delightfulcreators:incomplete_dumplings": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:grain": 0.4753,
+        "nutritional:protein": 0.2571,
+        "nutritional:vegetable": 0.2677
+      }
+    },
+    "delightfulcreators:incomplete_egg_sandwich": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:grain": 0.3461,
+        "nutritional:protein": 0.6539
+      }
+    },
+    "delightfulcreators:incomplete_fried_rice": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:grain": 0.5401,
+        "nutritional:vegetable": 0.4599
+      }
+    },
+    "delightfulcreators:incomplete_fruit_salad": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:fruit": 0.7103,
+        "nutritional:vegetable": 0.2897
+      }
+    },
+    "delightfulcreators:incomplete_grilled_salmon": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:fruit": 0.1549,
+        "nutritional:protein": 0.5345,
+        "nutritional:vegetable": 0.3105
+      }
+    },
+    "delightfulcreators:incomplete_hamburger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:grain": 0.235,
+        "nutritional:protein": 0.4056,
+        "nutritional:vegetable": 0.3594
+      }
+    },
+    "delightfulcreators:incomplete_honey_glazed_ham": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:fruit": 0.3333,
+        "nutritional:protein": 0.6667
+      }
+    },
+    "delightfulcreators:incomplete_horse_feed": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:fruit": 0.3333,
+        "nutritional:grain": 0.3333,
+        "nutritional:vegetable": 0.3333
+      }
+    },
+    "delightfulcreators:incomplete_mixed_salad": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:vegetable": 1.0
+      }
+    },
+    "delightfulcreators:incomplete_mushroom_rice": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:grain": 0.4428,
+        "nutritional:protein": 0.2603,
+        "nutritional:vegetable": 0.2968
+      }
+    },
+    "delightfulcreators:incomplete_mutton_wrap": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:grain": 0.3212,
+        "nutritional:protein": 0.3854,
+        "nutritional:vegetable": 0.2934
+      }
+    },
+    "delightfulcreators:incomplete_nether_salad": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:vegetable": 1.0
+      }
+    },
+    "delightfulcreators:incomplete_pasta_dish": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:grain": 0.7778,
+        "nutritional:protein": 0.2222
+      }
+    },
+    "delightfulcreators:incomplete_pasta_with_meatballs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:grain": 0.2487,
+        "nutritional:protein": 0.4844,
+        "nutritional:vegetable": 0.2669
+      }
+    },
+    "delightfulcreators:incomplete_pasta_with_mutton_chop": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:grain": 0.2508,
+        "nutritional:protein": 0.4755,
+        "nutritional:vegetable": 0.2737
+      }
+    },
+    "delightfulcreators:incomplete_pumpkin_pie": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:grain": 0.5,
+        "nutritional:vegetable": 0.5
+      }
+    },
+    "delightfulcreators:incomplete_rice_roll_medley": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:grain": 0.5225,
+        "nutritional:protein": 0.3108,
+        "nutritional:vegetable": 0.1667
+      }
+    },
+    "delightfulcreators:incomplete_roast_chicken": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:protein": 1.0
+      }
+    },
+    "delightfulcreators:incomplete_roasted_mutton_chops": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:grain": 0.2476,
+        "nutritional:protein": 0.5084,
+        "nutritional:vegetable": 0.244
+      }
+    },
+    "delightfulcreators:incomplete_shepherds_pie": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:grain": 0.3538,
+        "nutritional:protein": 0.2878,
+        "nutritional:vegetable": 0.3584
+      }
+    },
+    "delightfulcreators:incomplete_squid_ink_pasta": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:grain": 0.2608,
+        "nutritional:protein": 0.5198,
+        "nutritional:vegetable": 0.2194
+      }
+    },
+    "delightfulcreators:incomplete_steak_and_potatoes": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:grain": 0.1844,
+        "nutritional:protein": 0.3796,
+        "nutritional:vegetable": 0.436
+      }
+    },
+    "delightfulcreators:incomplete_stuffed_potato": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:protein": 0.1203,
+        "nutritional:vegetable": 0.8797
+      }
+    },
+    "delightfulcreators:incomplete_stuffed_pumpkin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:vegetable": 1.0
+      }
+    },
+    "delightfulcreators:incomplete_sweet_berry_cheesecake": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:dairy": 0.4,
+        "nutritional:fruit": 0.4,
+        "nutritional:grain": 0.2
+      }
+    },
+    "delightfulcreators:incomplete_vegetable_noodles": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "delightfulcreators"
+        }
+      ],
+      "scales": {
+        "nutritional:grain": 0.235,
+        "nutritional:protein": 0.1228,
+        "nutritional:vegetable": 0.6422
+      }
+    },
     "delightfulcreators:mushroom_stew_bucket": {
       "neoforge:conditions": [
         {
@@ -25091,6 +25710,18 @@
       "scales": {
         "nutritional:protein": 0.5647,
         "nutritional:vegetable": 0.4353
+      }
+    },
+    "farmersdelight:barbecue_stick": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "farmersdelight"
+        }
+      ],
+      "scales": {
+        "nutritional:protein": 0.3333,
+        "nutritional:vegetable": 0.6667
       }
     },
     "farmersdelight:beef_patty": {

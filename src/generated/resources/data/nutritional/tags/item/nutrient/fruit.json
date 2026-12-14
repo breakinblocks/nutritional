@@ -106,6 +106,30 @@
       "required": false
     },
     {
+      "id": "delightfulcreators:incomplete_apple_pie",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_fruit_salad",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_grilled_salmon",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_honey_glazed_ham",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_horse_feed",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_sweet_berry_cheesecake",
+      "required": false
+    },
+    {
       "id": "farmers_delight_christmas_editio:candy_cane",
       "required": false
     },
@@ -231,6 +255,30 @@
     },
     {
       "id": "aquaculturedelight:jellyfish_jelly",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:apple_jelly",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:cocoa_fudge",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:glittering_grenadine",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:glow_berry_marmalade",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:pickled_pickles",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:sweet_berry_jam",
       "required": false
     },
     {

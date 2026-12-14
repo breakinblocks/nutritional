@@ -11,6 +11,7 @@ final class CompatDelightAddons {
         alexscavesdelight();
         alexsdelight();
         aquaculturedelight();
+        brewinandchewin();
         casualnessdelight();
         cheesedelight();
         crabbersdelight();
@@ -157,6 +158,29 @@ final class CompatDelightAddons {
         food("aquaculturedelight:tuna_spaghetti", s("grain", 0.2925f), s("protein", 0.4406f), s("vegetable", 0.2669f));
         food("aquaculturedelight:turtle_meat_dish", s("protein", 0.578f), s("vegetable", 0.422f));
         food("aquaculturedelight:unusual_fish_soup", s("grain", 0.2067f), s("protein", 0.429f), s("vegetable", 0.3643f));
+    }
+
+    private static void brewinandchewin() {
+        food("brewinandchewin:apple_jelly", s("fruit", 1.0f));
+        food("brewinandchewin:cheesy_pasta", s("dairy", 0.25f), s("grain", 0.1944f), s("protein", 0.3056f), s("vegetable", 0.25f));
+        food("brewinandchewin:cocoa_fudge", s("dairy", 0.3333f), s("fruit", 0.6667f));
+        food("brewinandchewin:creamy_onion_soup", s("dairy", 0.25f), s("grain", 0.25f), s("vegetable", 0.5f));
+        food("brewinandchewin:fiery_fondue", s("dairy", 0.3333f), s("grain", 0.1667f), s("protein", 0.1667f), s("vegetable", 0.3333f));
+        food("brewinandchewin:flaxen_cheese_wedge", s("dairy", 1.0f));
+        food("brewinandchewin:glittering_grenadine", s("fruit", 1.0f));
+        food("brewinandchewin:glow_berry_marmalade", s("fruit", 1.0f));
+        food("brewinandchewin:ham_and_cheese_sandwich", s("dairy", 0.25f), s("grain", 0.5f), s("protein", 0.25f));
+        food("brewinandchewin:horror_lasagna", s("dairy", 0.4f), s("grain", 0.1556f), s("protein", 0.0444f), s("vegetable", 0.4f));
+        food("brewinandchewin:jerky", s("protein", 1.0f));
+        food("brewinandchewin:kimchi", s("vegetable", 1.0f));
+        food("brewinandchewin:kippers", s("protein", 0.6667f), s("vegetable", 0.3333f));
+        food("brewinandchewin:pickled_pickles", s("fruit", 0.5f), s("vegetable", 0.5f));
+        food("brewinandchewin:pizza_slice", s("dairy", 0.1429f), s("grain", 0.4286f), s("protein", 0.1429f), s("vegetable", 0.2857f));
+        food("brewinandchewin:quiche_slice", s("dairy", 0.3437f), s("grain", 0.1008f), s("protein", 0.4444f), s("vegetable", 0.1111f));
+        food("brewinandchewin:scarlet_cheese_wedge", s("dairy", 1.0f));
+        food("brewinandchewin:scarlet_pierogi", s("dairy", 0.25f), s("grain", 0.2056f), s("protein", 0.0444f), s("vegetable", 0.5f));
+        food("brewinandchewin:sweet_berry_jam", s("fruit", 1.0f));
+        food("brewinandchewin:vegetable_omelet", s("dairy", 0.2f), s("protein", 0.4f), s("vegetable", 0.4f));
     }
 
     private static void casualnessdelight() {

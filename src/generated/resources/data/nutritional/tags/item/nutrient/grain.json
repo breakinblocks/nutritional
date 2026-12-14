@@ -177,6 +177,90 @@
       "required": false
     },
     {
+      "id": "delightfulcreators:incomplete_apple_pie",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_bacon_sandwich",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_chicken_sandwich",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_dumplings",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_egg_sandwich",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_fried_rice",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_hamburger",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_horse_feed",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_mushroom_rice",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_mutton_wrap",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_pasta_dish",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_pasta_with_meatballs",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_pasta_with_mutton_chop",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_pumpkin_pie",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_rice_roll_medley",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_roasted_mutton_chops",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_shepherds_pie",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_squid_ink_pasta",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_steak_and_potatoes",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_sweet_berry_cheesecake",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_vegetable_noodles",
+      "required": false
+    },
+    {
       "id": "delightfulcreators:noodle_soup_bucket",
       "required": false
     },
@@ -490,6 +574,38 @@
     },
     {
       "id": "aquaculturedelight:unusual_fish_soup",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:cheesy_pasta",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:creamy_onion_soup",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:fiery_fondue",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:ham_and_cheese_sandwich",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:horror_lasagna",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:pizza_slice",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:quiche_slice",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:scarlet_pierogi",
       "required": false
     },
     {

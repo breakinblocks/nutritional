@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "farmersdelight:barbecue_stick",
+      "required": false
+    },
+    {
       "id": "farmersdelight:beef_patty",
       "required": false
     },
@@ -234,6 +238,90 @@
     },
     {
       "id": "delightfulcreators:fish_stew_bucket",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_bacon_and_eggs",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_bacon_sandwich",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_chicken_sandwich",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_dumplings",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_egg_sandwich",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_grilled_salmon",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_hamburger",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_honey_glazed_ham",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_mushroom_rice",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_mutton_wrap",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_pasta_dish",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_pasta_with_meatballs",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_pasta_with_mutton_chop",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_rice_roll_medley",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_roast_chicken",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_roasted_mutton_chops",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_shepherds_pie",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_squid_ink_pasta",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_steak_and_potatoes",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_stuffed_potato",
+      "required": false
+    },
+    {
+      "id": "delightfulcreators:incomplete_vegetable_noodles",
       "required": false
     },
     {
@@ -602,6 +690,46 @@
     },
     {
       "id": "aquaculturedelight:unusual_fish_soup",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:cheesy_pasta",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:fiery_fondue",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:ham_and_cheese_sandwich",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:horror_lasagna",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:jerky",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:kippers",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:pizza_slice",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:quiche_slice",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:scarlet_pierogi",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:vegetable_omelet",
       "required": false
     },
     {
